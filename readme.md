@@ -122,4 +122,4 @@ Para executar o experimento, execute o comando: **python3 1paralelo.py**.
 Para realizar a análise estatística e gerar os gráficos, execute o comando: **python3 2analisa.py**.
 
 
-[Acelerando o Python](https://img.youtube.com/vi/O004TajeCeE/0.jpg)](https://www.youtube.com/watch?v=O004TajeCeE)
+[![Acelerando o python](https://img.youtube.com/vi/O004TajeCeE/0.jpg)](https://www.youtube.com/watch?v=O004TajeCeE)
