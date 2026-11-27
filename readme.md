@@ -113,7 +113,7 @@ As figuras abaixo apresentam graficamente os resultados da comparação de desem
 Os resultados empíricos ratificam a distinção fundamental entre **concorrência** e **paralelismo real** no ecossistema Python. Para tarefas intensivas de processamento matemático (*CPU-bound*), o modelo de **múltiplos processos isolados** — seja via `multiprocessing.Pool` ou `ProcessPoolExecutor` — é estritamente necessário para contornar as limitações do GIL e obter escalabilidade real na arquitetura *multicore* dos processadores modernos.
 
 
-### 6. Replicação do experimento
+## 6. Replicação do experimento
 
 Para aumentar ou reduzir a complexidade do experimento, para alterar o tempo de execução, altere o parâmetro **complexidade** no arquivo **0params.cfg**.
 
@@ -121,5 +121,7 @@ Para executar o experimento, execute o comando: **python3 1paralelo.py**.
 
 Para realizar a análise estatística e gerar os gráficos, execute o comando: **python3 2analisa.py**.
 
+
+## Resumo em Video
 
 [![Acelerando o python](https://img.youtube.com/vi/O004TajeCeE/0.jpg)](https://www.youtube.com/watch?v=O004TajeCeE)
