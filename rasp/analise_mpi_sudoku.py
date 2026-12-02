@@ -417,4 +417,4 @@ ax.set_ylabel("Ganho de Desempenho (%)")
 fig.savefig("graficos_mpi/8_ganho_relativo_ciclica.png")
 plt.close(fig)
 
-print("[SUCESSO] Gráficos 5 a 8 salvos na pasta 'graficos_mpi/'.")
+print("[SUCESSO] Gráficos salvos na pasta 'graficos_mpi/'.")
